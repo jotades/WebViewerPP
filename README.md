@@ -4,6 +4,8 @@ A PowerPoint add-in (`.ppam`) for Windows that shows **live, interactive website
 
 Each page opens in a Microsoft Edge window in app mode (no address bar), placed exactly over a frame on the slide. Edge's title bar and border are clipped away, so only the page is visible.
 
+![A live website inside a slide in PowerPoint's Normal view, with the Web Viewer tab open](docs/live-in-editor.png)
+
 ## Installation
 
 1. Download `WebViewer.ppam`.
@@ -15,6 +17,8 @@ A **Web Viewer** tab appears on the ribbon.
 > If Windows blocks the downloaded file: right-click `WebViewer.ppam` → *Properties* → check **Unblock** → OK.
 
 ## Usage
+
+![The Web Viewer ribbon tab](docs/ribbon.png)
 
 | Button | What it does |
 |---|---|
