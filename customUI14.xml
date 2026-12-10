@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui">
+  <ribbon>
+    <tabs>
+      <tab id="tabWebViewer" label="Web Viewer">
+        <group id="grpWebPages" label="Web pages">
+          <button id="btnInsert" label="Insert web page" size="large"
+                  imageMso="HyperlinkInsert" onAction="WVR_Insert"
+                  screentip="Insert web page"
+                  supertip="Adds a frame to the slide that shows a website. In the slide show the website is live and interactive."/>
+          <button id="btnEditUrl" label="Edit URL" size="large"
+                  imageMso="PropertySheet" onAction="WVR_EditUrl"
+                  screentip="Edit URL"
+                  supertip="Changes the address of the selected web frame."/>
+          <button id="btnZoom" label="Page zoom" size="large"
+                  imageMso="ZoomDialog" onAction="WVR_Zoom"
+                  screentip="Page zoom"
+                  supertip="Zooms the page in the selected frame in or out. Useful when, in a small space, the page covers its content with menus."/>
+        </group>
+        <group id="grpBorder" label="Frame">
+          <toggleButton id="tglBar" label="Edge title bar" size="large"
+                        imageMso="WindowsArrangeAll" onAction="WVR_ToggleBar" getPressed="WVR_GetBarPressed"
+                        screentip="Edge title bar"
+                        supertip="Shows or hides Edge's dark title bar (title and - [] X buttons) above the web pages. When hidden, only the page is visible."/>
+          <control idMso="ShapeOutlineColorPicker" size="large" label="Border"
+                   screentip="Page border"
+                   supertip="Color, weight and dashes of the border around the selected web frame. 'No Outline' removes it."/>
+        </group>
+        <group id="grpView" label="View">
+          <toggleButton id="tglEdit" label="Live in editor" size="large"
+                        imageMso="WebPagePreview" onAction="WVR_ToggleEdit" getPressed="WVR_GetEditPressed"
+                        screentip="Live in editor"
+                        supertip="Shows the web pages in Normal view too. Turn it off to move or resize the frames."/>
+          <button id="btnBrowser" label="Open in browser" size="large"
+                  imageMso="FileOpen" onAction="WVR_OpenBrowser"
+                  screentip="Open in browser"
+                  supertip="Opens the website of the selected frame in Microsoft Edge."/>
+        </group>
+        <group id="grpHelp" label="Help">
+          <button id="btnAbout" label="About" size="large"
+                  imageMso="Help" onAction="WVR_About"/>
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>

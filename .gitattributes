@@ -1,0 +1,5 @@
+# VBA modules must keep Windows line endings to import correctly
+*.bas  text eol=crlf
+*.cls  text eol=crlf
+*.ps1  text eol=crlf
+*.ppam binary
